@@ -17,7 +17,7 @@ export default function Image({
   return (
     <div className={`relative ${containerClassName}`}>
       <Img
-        src={"public" + src}
+        src={src}
         alt={alt}
         className={`w-full h-full object-cover ${className}`}
         loader={

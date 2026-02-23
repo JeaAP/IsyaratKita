@@ -131,13 +131,13 @@ export default function Exercise() {
 
       {mode === "list" && (
         <div className="grid gap-5
-                grid-cols-2
-                sm:grid-cols-3
-                md:grid-cols-4
-                lg:grid-cols-5
-                xl:grid-cols-6">
+          grid-cols-2
+          sm:grid-cols-3
+          md:grid-cols-4
+          lg:grid-cols-5
+          xl:grid-cols-6 justify-center">
           {Array.from(text).map((char, idx) => {
-            if (char === " ") return <div key={idx} className="w-8 h-8" />;
+            if (char === " ") return <div key={idx} className="-col-start-1" />
             return (
               <LetterCard key={idx} signLanguage={getSignLanguage(char)} />
             );
